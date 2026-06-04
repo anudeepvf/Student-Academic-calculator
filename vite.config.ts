@@ -5,5 +5,5 @@ import tailwindcss from '@tailwindcss/vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/Student-Academic-calculator/',
+  base: process.env.VERCEL || process.env.VERCEL_ENV ? '/' : '/Student-Academic-calculator/',
 })
